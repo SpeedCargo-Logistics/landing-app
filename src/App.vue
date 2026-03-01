@@ -8,7 +8,7 @@
 
 <style>
 .site-wrapper {
-    background: url(../../public/background.jpg) no-repeat;
+    background: url(background.jpg) no-repeat;
     background-size: 100%;
   }
 </style>
